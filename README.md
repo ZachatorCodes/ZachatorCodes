@@ -5,7 +5,7 @@
 
 - 🔭 I am currently working on a website for a whitewater rafting company
 - 🌱 I am actively learning more about software engineering and DSA
-- 🎓 I am currently in school working towards a double Bachelors in Computer Science and Mathematics
+- 🎓 I am currently in school working towards a Bachelors in Computer Science
 - 💬 Ask me about my time as a fullstack developement bootcamp student
 - 📄 Know about my experiences as a private and group STEM / programing instructor
 - 🌐 Visit my [portfolio / resume website](https://zachatorcodes.github.io/personal-website/)
