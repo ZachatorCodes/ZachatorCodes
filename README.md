@@ -8,4 +8,4 @@
 - 🎓 I am currently in school working towards a Bachelors in Computer Science
 - 💬 Ask me about my time as a fullstack developement bootcamp student
 - 📄 Know about my experiences as a private and group STEM / programing instructor
-- 🌐 Visit my [portfolio / resume website](https://zachatorcodes.github.io/personal-website/)
+- 🌐 Visit my [portfolio / resume website](https://zachatorcodes.github.io)
